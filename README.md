@@ -89,8 +89,8 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 ## 🤝 Let's Connect
 
 - **GitHub:** https://github.com/CodeWithGB
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
+- **LinkedIn:** https://www.linkedin.com/in/gaurav-bodhe-847715243/
+- **Email:** gaurav.official2002@gmail.com
 
 ---
 
