@@ -1,16 +1,99 @@
-## Hi there 👋
+# Hi, I'm Gaurav Bodhe 👋
 
-<!--
-**CodeWithGB/CodeWithGB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Analyst passionate about exploring data, discovering meaningful insights, and solving real-world business problems through data-driven approaches.
+
+I enjoy working with datasets, performing exploratory data analysis, writing SQL queries, and building insightful dashboards.
+
+---
+
+## 🎯 About Me
+
+- 📊 Aspiring Data Analyst seeking entry-level opportunities.
+- 🐍 Interested in Python-based data analysis and automation.
+- 🗄️ Practicing SQL and relational database management.
+- 📈 Interested in Power BI, Excel, and business intelligence.
+- 🔍 Passionate about data cleaning, visualization, and extracting actionable insights.
+- 🌱 Continuously learning and improving my analytical skills.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Database | MySQL, SQL |
+| Visualization | Power BI, Tableau |
+| Spreadsheet | Microsoft Excel |
+| Development Tools | Jupyter Notebook, Git, GitHub |
+
+---
+
+## 📂 Featured Projects
+
+### 1. Retail Sales Forecasting
+**Technologies:** Python, Pandas, Data Analysis
+
+- Explore historical retail sales data.
+- Identify sales patterns and trends.
+- Develop forecasting workflows.
+- Generate insights for business planning.
+
+### 2. Macro Forecasting Studio
+**Technologies:** Python, Data Analysis
+
+- Analyze macroeconomic indicators.
+- Explore historical economic trends.
+- Develop forecasting workflows.
+
+### 3. SafeSQL AI Analyst
+**Technologies:** Python, SQL
+
+- Explore SQL-driven analytical workflows.
+- Work with structured data and database queries.
+- Demonstrate practical SQL analysis concepts.
+
+### 4. Car Price Prediction
+**Technologies:** Python, Machine Learning
+
+- Explore factors influencing vehicle prices.
+- Perform data preprocessing and exploratory analysis.
+- Build a predictive modelling workflow.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced SQL and MySQL
+- Excel for Data Analysis
+- Power BI and DAX
+- Python for Data Analytics
+- Statistics and Business Analytics
+
+---
+
+## 💼 Career Interests
+
+- Data Analyst
+- Junior Data Analyst
+- Business Intelligence Analyst
+- Reporting Analyst
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** https://github.com/CodeWithGB
+- **LinkedIn:** [Add your LinkedIn URL]
+- **Email:** [Add your professional email]
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Always learning. Always analyzing. Always improving.*
