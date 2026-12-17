@@ -27,7 +27,7 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 |---|---|
 | Programming | Python |
 | Data Analysis | Pandas, NumPy |
-| Database | MySQL, SQL |
+| Database | MySQL, SQL, PosgreSQL, DuckDB|
 | Visualization | Power BI, Tableau |
 | Spreadsheet | Microsoft Excel |
 | Development Tools | Jupyter Notebook, Git, GitHub |
@@ -88,6 +88,7 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 
 ## 🤝 Let's Connect
 
+- **Portfolio:** https://gauravbodhe.vercel.app
 - **GitHub:** https://github.com/CodeWithGB
 - **LinkedIn:** https://www.linkedin.com/in/gaurav-bodhe-847715243/
 - **Email:** gaurav.official2002@gmail.com
