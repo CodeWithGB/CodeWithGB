@@ -26,11 +26,11 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 | Category | Technologies |
 |---|---|
 | Programming | Python |
-| Data Analysis | Pandas, NumPy |
+| Data Analysis | Pandas, NumPy,SciPy, Scikit-learn, Statsmodels |
 | Database | MySQL, SQL, PosgreSQL, DuckDB|
-| Visualization | Power BI, Tableau |
+| Visualization | Power BI, Tableau, Streamlit, Plotly |
 | Spreadsheet | Microsoft Excel |
-| Development Tools | Jupyter Notebook, Git, GitHub |
+| Development Tools | Jupyter Notebook, Google Colab Git, GitHub |
 
 ---
 
