@@ -37,7 +37,7 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 ## 📂 Featured Projects
 
 ### 1. Retail Sales Forecasting
-**Technologies:** Python, Pandas, Data Analysis
+**Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-learn, Statsmodels, Matplotlib, Seaborn
 
 - Explore historical retail sales data.
 - Identify sales patterns and trends.
@@ -45,21 +45,21 @@ I enjoy working with datasets, performing exploratory data analysis, writing SQL
 - Generate insights for business planning.
 
 ### 2. Macro Forecasting Studio
-**Technologies:** Python, Data Analysis
+**Technologies:** Python, Streamlit, Statsmodels, SciPy, Plotly, Pandas, NumPy, pytest
 
 - Analyze macroeconomic indicators.
 - Explore historical economic trends.
 - Develop forecasting workflows.
 
 ### 3. SafeSQL AI Analyst
-**Technologies:** Python, SQL
+**Technologies:** Python, Streamlit, DuckDB, Gemini API, sqlglot, Plotly, Pandas
 
 - Explore SQL-driven analytical workflows.
 - Work with structured data and database queries.
 - Demonstrate practical SQL analysis concepts.
 
 ### 4. Car Price Prediction
-**Technologies:** Python, Machine Learning
+**Technologies:**  Python, Streamlit, Scikit-learn, Optuna, Pandas, NumPy, SciPy
 
 - Explore factors influencing vehicle prices.
 - Perform data preprocessing and exploratory analysis.
